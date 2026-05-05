@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.game-board {
+    width: 100%;
+    height: 700px;
+    border-bottom: 15px solid rgb(35, 160, 35);
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(#87CEEB, #E0F6FF);
+}
+
+.pipe {
+    position: absolute; 
+    bottom: 0; 
+    width: 80px; 
+    animation: pipe-animation 1.5s infinite linear;
+}
+
+.luigi {
+    width: 180px; 
+    position: absolute; 
+    bottom: 0;
+}
+
+.jump {
+    animation: jump 0.5s ease-out;
+}
+
+.clouds {
+    position: absolute;
+    top: 50px;
+    width: 300px;
+    animation: clouds-animation 20s infinite linear;
+}
+
+/* HUD */
+.hud {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(96, 118, 150, 0.6);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* botão */
+.restart {
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(45deg, #28a745, #4cd964);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Animações */
+@keyframes pipe-animation {
+    from {
+        right: -80px;
+    }
+    to {
+        right: 100%;
+    }
+}
+
+@keyframes jump {
+    0% { bottom: 0; }
+    40% { bottom: 180px; }
+    50% { bottom: 180px; }
+    60% { bottom: 180px; }
+    100% { bottom: 0; }
+}
+
+@keyframes clouds-animation {
+    from {
+        right: -300px;
+    }
+    to {
+        right: 100%;
+    }
+}

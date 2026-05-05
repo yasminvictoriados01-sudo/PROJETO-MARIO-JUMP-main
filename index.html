@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <script src="./js/script.js" defer></script>
+
+    <title>Mario Jump</title>
+</head>
+
+<body>
+
+    <!-- Container principal do jogo -->
+    <div class="game-board">
+
+        <!-- inserir nuvens -->
+        <img src="./img/clouds.png" class="clouds">
+
+        <!-- inserir personagem -->
+        <img src="./img/Gameover-luigi1.gif" class="luigi">
+
+        <!-- inserir obstáculo -->
+        <img src="./img/pipe.png" class="pipe">
+
+        <!-- HUD -->
+        <div class="hud">
+            <div> Vidas: <span id="vidas">3</span></div>
+            <div> Pontos: <span id="pontos">0</span></div>
+            <div> Pulos: <span id="pulos">0</span></div>
+        </div>
+
+        <!-- botão reiniciar -->
+        <button class="restart" style="display: none;">Reiniciar</button>
+
+        <!-- áudios -->
+        <audio id="theme" src="./audio/theme.mp3" loop preload="auto"></audio>
+        <audio id="dead" src="./audio/dead.mp3" preload="auto"></audio>
+
+    </div>
+
+</body>
+
+</html>
